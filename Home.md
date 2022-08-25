@@ -8,7 +8,7 @@ I buy an E73-TBB development tool from https://www.ebyte.com/, there is mainly a
 ![sch_E73-2G4M04S1BX](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/sch_E73-2G4M04S1BX.png?raw=true)
 
 
-and the schematic of E73-TBB:
+and the schematic of E73-TBB as below, if you need to put a ch340 in your own circuit, you can reference the circuit which at the corner bottom left.
 
 ![sch_E73-TBB](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/sch_E73-TBB.png?raw=true)
 
