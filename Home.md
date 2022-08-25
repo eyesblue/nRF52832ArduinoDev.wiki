@@ -20,20 +20,6 @@ For me, I buy a J-Link clone from China, I'm lucky, the seller teaches me how to
 
 ![BurnBootloaderPic](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/BurnBootLoader.png?raw=true)
 
-Board: Adafruit feather nRF52832
-SoftDevice: S132 6.1.1
-Debug: level 0
-Debug output: Serial
-Port: Com 10(The J-Link COM port shown in the device manager)
-Programmer: J-Link for Bluefruit nRF52
 
-the configuration is for the J-Link debugger, it may differ if you use other SWD tools. if you luck, it may show you like that:
+if you are lucky, it may show a message like the above picture.
 
-
-`Parsing hex file.
-Erasing user available code and UICR flash areas.
-Applying system reset.
-Checking that the area to write is not protected.
-Programing device.
-Applying system reset.
-Run.`
