@@ -35,10 +35,10 @@ You should change the COM Port to your [USB to UART port] or [FTDI port], and th
 for my E73-TBB, it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wire complete for FTDI, it lake the DTR wire, in this case, we have 2 choices:
 
 1. Connect the [P0.20/TRACECLK] pin to GND then reboot, it will force the MCU to get into DFU mode, it is the Bluefruit feather feature.
-2. Wire the 100kΩ resistance and 100nF capacitance complete the FTDI circuit.
+2. Wire the 10kΩ resistance and 100nF capacitance complete the FTDI circuit.
 
 
-I wire the leaked components to complete the FTDI circuit, it wires 100kΩ resistance from VCC and 100nF capacitance from DTR of ch340 to RESET(P0.21).
+I wire the leaked components to complete the FTDI circuit, it wires 10kΩ resistance from VCC and 100nF capacitance from DTR of ch340 to RESET(P0.21).
 
 ![wireDTR](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/20220825_155343.jpg?raw=true)
 
