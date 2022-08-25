@@ -16,7 +16,9 @@ As you can see, the E73-TBB is really simple, there are not too many elements on
 
 First of all, you must success flash the Arduino bootloader on the board, there are many guides for such a procedure, and it may be the most difficult part of the project, you can use J-Link, ST-Link, or many other tools for that, I can't give you any support here, the story starts after you success burn the bootloader on your development board or raw nRF52832 chip.
 
-For me, I buy a J-Link clone from China, I'm lucky, the seller teaches me how to get it to work step by step over 2 days, and the configuration of Arduino IDE for burning the bootloader is as below.
+For me, I buy a J-Link clone from China, I'm lucky, the seller teaches me how to get it to work step by step over 2 days, you should connect the Vref, SWDIO, SWDCLK, and GND between J-Link and your board, and the configuration of Arduino IDE for burning the bootloader is as below.
+
+![BurnBootloaderPic](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/BurnBootLoader.png?raw=true)
 
 Board: Adafruit feather nRF52832
 SoftDevice: S132 6.1.1
