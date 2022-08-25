@@ -42,4 +42,4 @@ I wire the leaked components to complete the FTDI circuit, it wires 10kΩ resist
 
 ![wireDTR](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/20220825_155343.jpg?raw=true)
 
-At last, you should always reference the [https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/introduction](Bluefruit nRF52 feather)    to develop your application.
+At last, you should always reference the [https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/introduction](Bluefruit nRF52 feather)      to develop your application.
