@@ -29,6 +29,7 @@ Ok, take off all J-Link wire from your board, we will not use it anymore, now co
 File -> Examples -> Basics -> Blink
 
 You should change the COM Port to your [USB to UART port] or [FTDI port], and the Programmer should change to [Bootloader DFU for Bluefruit nRF52], you should see the message like the picture below:
+
 ![FlashBlink](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/FlashBlink.png?raw=true)
 
 for my E73-TBB, then it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wire complete for FTDI, it lake the DTR wire, after I wire it, the board complete work.
