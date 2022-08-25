@@ -8,7 +8,7 @@ I buy an E73-TBB development tool from https://www.ebyte.com/, there is mainly a
 ![sch_E73-2G4M04S1BX](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/sch_E73-2G4M04S1BX.png?raw=true)
 
 
-and the schematic of E73-TBB as below, if you need to put a ch340 in your own circuit, you can reference the circuit which at the corner bottom left.
+and the schematic of E73-TBB as below, if you need to put a ch340 in your own circuit, you can reference the circuit at the corner bottom left.
 
 ![sch_E73-TBB](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/sch_E73-TBB.png?raw=true)
 
@@ -30,3 +30,6 @@ File -> Examples -> Basics -> Blink
 You should change the COM Port to your [USB to UART port] or [FTDI port], and the Programmer should change to [Bootloader DFU for Bluefruit nRF52], you should see the message like the picture below:
 ![FlashBlink](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/FlashBlink.png?raw=true)
 
+for my E73-TBB, then it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wire complete for FTDI, it lake the DTR wire, after I wire it, the board complete work.
+
+![wireDTR](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/20220825_155343.jpg?raw=true)
