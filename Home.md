@@ -1,6 +1,6 @@
 The repository shows you how to develop the nRF52832(RAW chip or integrate SMD) with Arduino IDE, we affectation our develop board as the [Bluefruit nRF52](https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/introduction), it means you must install the support package as descript in the [Adafruit nRF52 repository](https://github.com/adafruit/Adafruit_nRF52_Arduino) to your Arduino IDE.
 
-The guide also works on raw nRF52832 MCU soc, You may need an FTDI, wire the FTDI circuit like the picture below:
+The guide also works on raw nRF52832 MCU soc, You may need an FTDI, and wire the FTDI circuit like the picture below:
 ![nRF52832_FTDI](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/nRF52832_FTDI.png?raw=true)
 
 I buy an E73-TBB development tool from https://www.ebyte.com/, there is mainly an E73-2G4M04S1BX module on the board, the board just implements the base circuit on the board, the schematic of E73-2G4M04S1BX as the picture below.
