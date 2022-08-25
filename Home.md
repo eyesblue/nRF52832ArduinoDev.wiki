@@ -23,3 +23,4 @@ For me, I buy a J-Link clone from China, I'm lucky, the seller teaches me how to
 
 if you are lucky, it may show a message like the above picture.
 
+Ok, take off all J-Link wire from your board, we will not use it anymore, now connect the target board with a USB(if your target board should have or you connect with FTDI),
