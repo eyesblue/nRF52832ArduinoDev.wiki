@@ -32,6 +32,14 @@ You should change the COM Port to your [USB to UART port] or [FTDI port], and th
 
 ![FlashBlink](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/FlashBlink.png?raw=true)
 
-for my E73-TBB, then it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wire complete for FTDI, it lake the DTR wire, after I wire it, the board complete work.
+for my E73-TBB, then it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wire complete for FTDI, it lake the DTR wire, in this case, we have 2 choices:
+
+1. Connect the [P0.20/TRACECLK] pin to GND then reboot, it will force the MCU to get into DFU mode, it is the Bluefruit feather feature.
+2. Wire the 100kΩ resistance and 100nF capacitance complete the FTDI circuit.
+
+
+I wire the leaked components to complete the FTDI circuit, it wires 100kΩ resistance from VCC and 100nF capacitance from DTR of ch340 to RESET(P0.21).
 
 ![wireDTR](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/20220825_155343.jpg?raw=true)
+
+At last, you should always reference the [https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/introduction](Bluefruit nRF52 feather) to develop your application.
