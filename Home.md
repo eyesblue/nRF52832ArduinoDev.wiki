@@ -5,7 +5,7 @@ I buy an E73-TBB development tool from https://www.ebyte.com/, it is the start o
 ![sch_E73-2G4M04S1BX](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/sch_E73-2G4M04S1BX.png?raw=true)
 
 
-The guide also works on raw nRF52832 MCU soc, You may need an FTDI, and wire the FTDI circuit like the picture below:
+The guide also works on raw nRF52832 MCU soc, You may need an FTDI, and connect the FTDI circuit like the picture below:
 
 ![nRF52832_FTDI](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/nRF52832_FTDI.png?raw=true)
 
@@ -29,17 +29,17 @@ For me, I buy a J-Link clone from China, I'm lucky, the seller teaches me how to
 
 if you are lucky, it may show a message like the above picture.
 
-Ok, take off all J-Link wire from your board, we will not use it anymore, now connect the target board with a USB(your target board should have or you connect it with FTDI), and open the blink example:
+Ok, take off all J-Link wire from your board, we will not use it anymore, now connect the target board with a USB connector(your target board should have or you connect it with FTDI), and open the blink example:
 
 File -> Examples -> Basics -> Blink
 
-You should change the COM Port to your [USB to UART port] or [FTDI port], and the Programmer should change to [Bootloader DFU for Bluefruit nRF52], you should see the message like the picture below:
+You should change the COM Port to your [USB to UART port] or [FTDI port], and the Programmer should change to [Bootloader DFU for Bluefruit nRF52], you should see the configuration and flash message like the picture below:
 
 ![FlashBlink](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/FlashBlink.png?raw=true)
 
-for my E73-TBB, it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wire complete for FTDI, it lake the DTR wire, in this case, we have 2 choices:
+for my E73-TBB, it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wired complete circuit for FTDI, it lake the DTR wire, in this case, we have 2 choices:
 
-1. Connect the [P0.20/TRACECLK] pin to GND then reboot, it will force the MCU to get into DFU mode, it is the Bluefruit feather feature.
+1. Connect the [P0.20/TRACECLK] pin to GND then reboot the target board every time when I need to flash my program, it will force the MCU to get into DFU mode, it is the Bluefruit feather feature.
 2. Wire the 10kΩ resistance and 100nF capacitance complete the FTDI circuit.
 
 
