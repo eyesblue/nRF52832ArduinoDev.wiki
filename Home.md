@@ -45,6 +45,6 @@ for my E73-TBB, it can only flash my program once, then I need to burn the bootl
 
 I wire the leaked components to complete the FTDI circuit, it wires 10kΩ resistance from VCC and 100nF capacitance from DTR of ch340 to RESET(P0.21).
 
-![wireDTR](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/20220825_155343.jpg?raw=true)
+![wireDTR](https://github.com/eyesblue/nRF52832ArduinoDev/blob/main/img/DFU_solution.jpg?raw=true)
 
 At last, you should always reference the [https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/introduction](Bluefruit nRF52 feather)      to develop your application.
