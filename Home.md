@@ -41,7 +41,7 @@ You should change the COM Port to your [USB to UART port] or [FTDI port], and th
 
 for my E73-TBB, it can only flash my program once, then I need to burn the bootloader again then can flash my program, because my E73-TBB is not wired complete circuit for FTDI, there is a ch340 chip on the board, but it lake the DTR wire, in this case, we have 2 choices:
 
-1. Connect the [P0.20/TRACECLK] pin to GND then reboot the target board every time when I need to flash my program, it will force the MCU to get into DFU mode, it is the bootloader feature of Bluefruit feather.
+1. Connect the [P0.20/TRACECLK] pin to GND then reboot the target board every time when you need to flash your program, it will force the MCU to get into DFU mode, it is the bootloader feature of Bluefruit feather.
 2. Wire the 10kΩ resistance and 100nF capacitance complete the FTDI circuit.
 
 
